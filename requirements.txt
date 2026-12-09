@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+Pillow
+
+# Notebooks only (run on Kaggle):
+# torch
+# torchvision

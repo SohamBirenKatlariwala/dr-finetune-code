@@ -1,0 +1,13 @@
+image_a,label_a,split_a,image_b,label_b,split_b,corr,match,cross_split,label_conflict
+4ccfa0b4e96c,Proliferate_DR,val,33778d136069,Severe,val,0.9990392923355103,as stored,False,True
+b019a49787c1,Severe,train,e1fb532f55df,Severe,test,0.9989961981773376,as stored,True,False
+60f15dd68d30,Proliferate_DR,train,772af553b8b7,Severe,train,0.9989672303199768,as stored,False,True
+3435fd8675a2,Severe,train,c62585bd68fb,Proliferate_DR,train,0.9989650845527649,as stored,False,True
+9a94e0316ee3,Severe,train,2b48daf24be0,Severe,val,0.9989545941352844,as stored,True,False
+3ddb86eb530e,Moderate,train,3b018e8b7303,Severe,train,0.9989415407180786,as stored,False,True
+4d9fc85a8259,Severe,train,16ce555748d8,Proliferate_DR,train,0.998824417591095,as stored,False,True
+2f284b6a1940,Proliferate_DR,val,bb5083fae98f,Severe,val,0.9984157085418701,as stored,False,True
+cd93a472e5cd,Proliferate_DR,train,d035c2bd9104,Severe,train,0.997920036315918,as stored,False,True
+8688f3d0fcaf,Severe,train,bfefa7344e7d,Proliferate_DR,train,0.997158944606781,as stored,False,True
+0243404e8a00,Proliferate_DR,train,3ddb86eb530e,Moderate,train,0.9940516352653503,as stored,False,True
+0243404e8a00,Proliferate_DR,train,3b018e8b7303,Severe,train,0.9939929246902466,as stored,False,True

@@ -1,0 +1,7 @@
+geometry,probe,threshold,test_bal_acc,test_acc
+-,majority class (train),,0.5,0.5084745762711864
+original,family rule (family -> No DR),,0.6217113665389528,0.615819209039548
+normalized,coverage stump,0.7857043147087097,0.6385696040868454,0.64030131826742
+normalized,"depth-3 tree (coverage, height, width)",,0.680779054916986,0.6817325800376648
+original,coverage stump,0.822474867105484,0.6943167305236271,0.696798493408663
+original,"depth-3 tree (coverage, height, width)",,0.8810344827586207,0.8813559322033898
